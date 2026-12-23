@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hey there, I'm Copenhagen261 💡
 
-<!--
-**Copenhagen261/Copenhagen261** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Game developer · Bash
 
-Here are some ideas to get you started:
+> Morning! Debugging something, probably. Mostly Kotlin. Enjoys space and birdwatching. Speaks Vietnamese. ✌️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Learning Japanese and Russian
+- ⚡ Enjoys birdwatching
+- 💬 Ask me about CSS
+- 🔭 Currently building a game prototype
+- Native Polish, conversational Hebrew
+
+_Feel free to reach out if something here resonates._
